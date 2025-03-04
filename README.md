@@ -1,11 +1,8 @@
 # Password Strength Checker and Generator
 
-This Python script allows you to check the strength of a password and generate random passwords according to certain criteria.
-
 ## Table of Contents
 
 - [Description](#description)
-- [Prerequisites](#prerequisites)
 - [Usage](#usage)
 - [Contributing](#contributing)
 - [License](#license)
@@ -18,11 +15,6 @@ The script provides two main functionalities:
 
 2. **Random Password Generation**: You can choose to generate a random password with a specified length and number of digits. The script will generate a password meeting your criteria.
 
-## Prerequisites
-
-Before using the Password Strength Checker and Generator script, ensure you have the following:
-
-- Python 3.x installed on your system.
 
 ## Usage
 
@@ -44,7 +36,3 @@ Before using the Password Strength Checker and Generator script, ensure you have
 ## Contributing
 
 Contributions to this project are welcome! If you find any issues or have suggestions for improvement, please feel free to open an issue or submit a pull request.
-
-## License
-
-This project is licensed under the [MIT License](LICENSE).
