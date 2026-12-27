@@ -1,38 +1,51 @@
 # Password Strength Checker and Generator
 
-## Table of Contents
+A Python command-line tool that checks how strong a password is and can generate a random one for you.
 
-- [Description](#description)
-- [Usage](#usage)
-- [Contributing](#contributing)
-- [License](#license)
+## Features
 
-## Description
+- **Strength checker:** rates a password by its length and its mix of uppercase letters, lowercase letters and digits, and keeps asking until you enter a strong one
+- **Password generator:** creates a random password of the length you choose, with a minimum of 8 characters
+- **Input validation:** handles invalid entries with clear messages
 
-The script provides two main functionalities:
+## How passwords are rated
 
-1. **Password Strength Checking**: You can enter a password and the script will evaluate its strength based on criteria such as length, presence of uppercase letters, lowercase letters, and digits.
+| Rating | Requirements |
+| --- | --- |
+| Very strong | 10 or more characters with uppercase, lowercase and digits |
+| Strong | 8 or 9 characters with uppercase, lowercase and digits |
+| Not strong enough | Anything else |
 
-2. **Random Password Generation**: You can choose to generate a random password with a specified length and number of digits. The script will generate a password meeting your criteria.
+## Run it locally
 
+You only need Python 3. There is nothing else to install.
 
-## Usage
+```bash
+git clone https://github.com/ABarqawi9/Password-Strength-Validator.git
+cd Password-Strength-Validator
+python Password.py
+```
 
-1. Run the script using a Python interpreter.
-2. Choose one of the following options:
-   - Press 1 to enter your own password for strength checking.
-   - Press 2 to generate a random password.
+Press `1` to check your own password or `2` to generate one.
 
-### Option 1: Password Strength Checking
+```
+Press 1 to enter your own password or 2 to generate a random password: 1
+Enter a password: abcdefghij
+Password is not strong enough. Please enter a stronger password.
+Enter a password: Abcdefgh12
+Password strength: Very strong
+```
 
-- Enter a password when prompted.
-- The script will evaluate the strength of the password based on various criteria and provide feedback on its strength.
+## Scope
 
-### Option 2: Random Password Generation
+This is a learning project. For real accounts, use a password manager to create and store your passwords.
 
-- Choose the number of digits you want in the password.
-- The script will generate a random password meeting your criteria and display it.
+## Possible improvements
 
-## Contributing
+- Include special characters in both the rating and the generator
+- Use Python's `secrets` module for cryptographically secure passwords
+- Explain which requirement a weak password is missing
 
-Contributions to this project are welcome! If you find any issues or have suggestions for improvement, please feel free to open an issue or submit a pull request.
+## Author
+
+**Abdelrahman Barqawi** · [GitHub](https://github.com/ABarqawi9)
