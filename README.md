@@ -23,8 +23,10 @@ You only need Python 3. There is nothing else to install.
 ```bash
 git clone https://github.com/ABarqawi9/Password-Strength-Validator.git
 cd Password-Strength-Validator
-python Password.py
+python3 Password.py
 ```
+
+On Windows, use `python` instead of `python3`.
 
 Press `1` to check your own password or `2` to generate one.
 
